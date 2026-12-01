@@ -4,15 +4,15 @@
  "sites": [
   {
    "key": "cms1",
-   "name": "💞黑色影视💞",
+   "name": "43-HG",
    "type": 1,
-   "api": "https://heiliaozyapi.com/api.php/provide/vod/",
+   "api": "https://hong.hgyx.vip/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "_ok": true,
-   "_n": 50,
-   "_ms": 701
+   "_n": 20,
+   "_ms": 813
   },
   {
    "key": "cms0",
@@ -24,10 +24,34 @@
    "filterable": 1,
    "_ok": true,
    "_n": 20,
-   "_ms": 3941
+   "_ms": 1029
   },
   {
-   "key": "cms7",
+   "key": "cms2",
+   "name": "茅台资源",
+   "type": 1,
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_ok": true,
+   "_n": 20,
+   "_ms": 5070
+  },
+  {
+   "key": "cms3",
+   "name": "62-秒播",
+   "type": 1,
+   "api": "https://api.zeqaht.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_ok": true,
+   "_n": 20,
+   "_ms": 5408
+  },
+  {
+   "key": "cms9",
    "name": "🎬黄果短剧·本机",
    "type": 1,
    "api": "http://127.0.0.1:8899/cms.json",
@@ -36,7 +60,7 @@
    "filterable": 1
   },
   {
-   "key": "cms8",
+   "key": "cms10",
    "name": "🎬黄果短剧",
    "type": 1,
    "api": "http://127.0.0.1:8899",
