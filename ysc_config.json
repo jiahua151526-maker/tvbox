@@ -12,7 +12,7 @@
    "filterable": 1,
    "_ok": true,
    "_n": 20,
-   "_ms": 813
+   "_ms": 793
   },
   {
    "key": "cms0",
@@ -24,19 +24,7 @@
    "filterable": 1,
    "_ok": true,
    "_n": 20,
-   "_ms": 1029
-  },
-  {
-   "key": "cms2",
-   "name": "茅台资源",
-   "type": 1,
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_ok": true,
-   "_n": 20,
-   "_ms": 5070
+   "_ms": 941
   },
   {
    "key": "cms3",
@@ -48,7 +36,19 @@
    "filterable": 1,
    "_ok": true,
    "_n": 20,
-   "_ms": 5408
+   "_ms": 2323
+  },
+  {
+   "key": "cms2",
+   "name": "茅台资源",
+   "type": 1,
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_ok": true,
+   "_n": 20,
+   "_ms": 4184
   },
   {
    "key": "cms9",
