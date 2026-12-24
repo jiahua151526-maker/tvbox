@@ -1,19 +1,375 @@
 {
  "v": 1,
- "updated": "2026-11-08T06:40:55.557Z",
- "count": 3,
+ "updated": "2026-12-24T06:57:13Z",
+ "count": 92,
  "lines": [
   {
-   "name": "clun-jsm",
+   "name": "😹动漫城",
+   "url": "https://www.yingm.cc/dm/dm.json"
+  },
+  {
+   "name": "🐂王二小🐮",
+   "url": "https://9280.kstore.vip/aiwex.json"
+  },
+  {
+   "name": "newwex·99站",
+   "url": "https://9280.kstore.space/newwex.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json"
+  },
+  {
+   "name": "changqing·72站",
+   "url": "https://13413.kstore.space/tv/changqing.json"
+  },
+  {
+   "name": "挺好📚在线",
+   "url": "https://ztha.top/TVBox/thdjk.json"
+  },
+  {
+   "name": "fish·104站",
+   "url": "https://6800.kstore.vip/fish.json"
+  },
+  {
+   "name": "🤓东篱🤓",
+   "url": "https://16151.kstore.space"
+  },
+  {
+   "name": "小凯📚在线",
+   "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
+  },
+  {
+   "name": "tvyuan·网盘58/1437",
+   "url": "https://cdn.jsdmirror.com/gh/25175/tvyuan@master/tvbox_full.json"
+  },
+  {
+   "name": "8815-wmz·网盘23/95",
+   "url": "https://8815.kstore.vip/tvbox/wmz"
+  },
+  {
+   "name": "寳盒📚在线",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+  },
+  {
+   "name": "qist-fty",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/fty.json"
+  },
+  {
+   "name": "月光📚在线",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"
+  },
+  {
+   "name": "🐹dxawi",
+   "url": "https://dxawi.github.io/0/0.json"
+  },
+  {
+   "name": "心魔📚在线",
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+  },
+  {
+   "name": "🚀小盒子",
+   "url": "http://xhztv.top/xhz"
+  },
+  {
+   "name": "SVIP📚在线",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json"
+  },
+  {
+   "name": "clun-jsm·网盘47/79",
    "url": "https://clun.top/jsm.json"
+  },
+  {
+   "name": "🚀香雅情线路",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"
+  },
+  {
+   "name": "🚀老刘备线路",
+   "url": "https://raw.liucn.cc/box/m.json"
+  },
+  {
+   "name": "qist-0826",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/0826.json"
+  },
+  {
+   "name": "VIP📚在线",
+   "url": "https://jiekou.netlify.app/svip.json"
+  },
+  {
+   "name": "🏄️高天流云",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+  },
+  {
+   "name": "盒子迷·91",
+   "url": "https://xn--i8sz35d1yr.top/%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96"
+  },
+  {
+   "name": "clun-box·100站",
+   "url": "https://clun.top/box.json"
+  },
+  {
+   "name": "⚪PG⚪",
+   "url": "https://www.252035.xyz/p/jsm.json"
+  },
+  {
+   "name": "🎬黄果短剧",
+   "url": "http://127.0.0.1:8899"
+  },
+  {
+   "name": "🎬黄果短剧·本机",
+   "url": "http://127.0.0.1:8899/cms.json"
+  },
+  {
+   "name": "🔞奥斯卡",
+   "url": "https://aosikazy.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞155",
+   "url": "https://155api.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞玉兔",
+   "url": "https://apiyutu.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞老色逼",
+   "url": "https://apilsbzy1.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞滴滴资源",
+   "url": "https://api.ddapi.cc/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞鸡坤资源",
+   "url": "https://jkunzyapi.com/api.php/provide/vod/"
+  },
+  {
+   "name": "🔞slapibf",
+   "url": "https://slapibf.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞lbapi",
+   "url": "https://lbapi9.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "潇洒·qist",
+   "url": "https://cdn.jsdmirror.com/gh/qist/tvbox@master/xiaosa/api.json"
+  },
+  {
+   "name": "qist-jsm",
+   "url": "https://cdn.jsdmirror.com/gh/qist/tvbox@master/jsm.json"
+  },
+  {
+   "name": "feim·125站",
+   "url": "http://yydsok.com/api/bendi/yydsapi/feim/api.json"
+  },
+  {
+   "name": "og·119站",
+   "url": "http://yydsok.com/api/bendi/yydsapi/og/api.json"
+  },
+  {
+   "name": "wdjyys·106站",
+   "url": "http://550.3vcn.work/wdjyys.json"
+  },
+  {
+   "name": "mybox·78站",
+   "url": "https://cdn.jsdmirror.com/gh/letian1650/mybox@main/m.json"
+  },
+  {
+   "name": "小盒子多仓·18",
+   "url": "http://xhztv.top/dc"
+  },
+  {
+   "name": "月光宝盒多仓·16",
+   "url": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc.json"
   },
   {
    "name": "qist-0827",
    "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/0827.json"
   },
   {
-   "name": "奥斯卡",
-   "url": "https://aosikazy.com/api.php/provide/vod/?ac=list"
+   "name": "qist-0825",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/0825.json"
+  },
+  {
+   "name": "qist-367·多站",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json"
+  },
+  {
+   "name": "qist-9918",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/9918.json"
+  },
+  {
+   "name": "qist-99188",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/99188.json"
+  },
+  {
+   "name": "qist-电视",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/dianshi.json"
+  },
+  {
+   "name": "gao-0827",
+   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json"
+  },
+  {
+   "name": "gao-0826",
+   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0826.json"
+  },
+  {
+   "name": "gao-js·大仓",
+   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json"
+  },
+  {
+   "name": "· 91md",
+   "url": "https://91md.me/api.php/provide/vod/from/mdm3u8/?ac=list"
+  },
+  {
+   "name": "· 🍀｜天堂｜采集",
+   "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/?ac=list"
+  },
+  {
+   "name": "· 百度",
+   "url": "https://api.apibdzy.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 新浪|点播",
+   "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 最大",
+   "url": "https://api.zuidapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 天涯",
+   "url": "http://tyyszy.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 墨斗|点播",
+   "url": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🍀｜360｜采集",
+   "url": "https://360zy.com/api.php/seaxml/vod/?ac=list"
+  },
+  {
+   "name": "· *黄AV资源",
+   "url": "https://www.pgxdy.com/api/json.php/?ac=list"
+  },
+  {
+   "name": "· 🐉┃索尼┃高清",
+   "url": "https://suoniapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· *辣椒资源",
+   "url": "https://apilj.com/api.php/provide/vod/at/json/?ac=list"
+  },
+  {
+   "name": "· 影视 • 星光4K[直连]",
+   "url": "https://xkykmovie.com/api/maccms/?ac=list"
+  },
+  {
+   "name": "· 奶香",
+   "url": "https://naixxzy.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 魔都",
+   "url": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🐝CK 资源",
+   "url": "https://ckzy.me/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 丫丫|点播",
+   "url": "https://cj.yayazy.net/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 极速[直连]",
+   "url": "https://jszyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 暴風[直连]",
+   "url": "https://apibfzy.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 速博|点播",
+   "url": "https://subocaiji.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· *麻豆视频2",
+   "url": "https://madouse.la/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 红牛|点播",
+   "url": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🐝新浪资源",
+   "url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 暴风|点播",
+   "url": "https://bfzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 闪电|点播",
+   "url": "http://sdzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🌪️暴风影音",
+   "url": "https://app.bfzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 牛牛|点播",
+   "url": "https://api.niuniuzy.me/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 巨量",
+   "url": "https://api.juliang.live/api/provide/vod/?ac=list"
+  },
+  {
+   "name": "🔞鸡坤资源",
+   "url": "https://jkunzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· *91麻豆",
+   "url": "https://91md.me/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 最大|点播",
+   "url": "http://zuidazy.me/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🐝光速资源",
+   "url": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· *鲨鱼资源",
+   "url": "https://shayuapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🦊火狐采集",
+   "url": "https://hhzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 影视 • 360",
+   "url": "https://360zy.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 🐼闪电资源网",
+   "url": "https://xsd.sdzyapi.com/api.php/provide/vod/?ac=list"
+  },
+  {
+   "name": "· 索尼┃资源",
+   "url": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/?ac=list"
+  },
+  {
+   "name": "· 🐝麻花资源",
+   "url": "https://api.1080zyku.com/inc/api_mac10.php/?ac=list"
+  },
+  {
+   "name": "· 影视 • 无尽",
+   "url": "https://api.wujinapi.com/api.php/provide/vod/?ac=list"
   }
  ]
 }
