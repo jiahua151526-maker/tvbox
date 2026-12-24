@@ -182,15 +182,6 @@
    "filterable": 1
   },
   {
-   "key": "cms_apiyutucom_0vsl6gh",
-   "name": "🔞玉兔",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "cms_apibfzycom_1das0ez",
    "name": "· 影视 • 暴風[直连]",
    "type": 1,
@@ -204,15 +195,6 @@
    "name": "· 速博|点播",
    "type": 1,
    "api": "https://subocaiji.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cms_apilsbzy1c_089oqpf_2",
-   "name": "· 老色逼资源站",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -294,24 +276,6 @@
    "name": "· 牛牛|点播",
    "type": 1,
    "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cms_155apicom_0g1anql_2",
-   "name": "· 155",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cms_lbapi9com_0dn4m7f",
-   "name": "🔞lbapi",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -420,15 +384,6 @@
    "name": "· 影视 • 无尽",
    "type": 1,
    "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cms_slapibfcom_0vdhyh3",
-   "name": "🔞slapibf",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
